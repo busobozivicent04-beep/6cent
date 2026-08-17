@@ -1,0 +1,2 @@
+# 6cent
+Make money
